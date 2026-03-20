@@ -1,0 +1,24 @@
+pipeline:
+  name: etl_pipeline_project
+
+steps:
+
+  extract:
+    input: data/superstore_2.csv
+
+
+  transform:
+    operations:
+      - limpieza
+      - conversion_fechas
+      - eliminacion_valores_invalidos
+
+  validate:
+    checks:
+      - nulos
+      - ventas_negativas
+      - cantidades_invalidas
+
+  load:
+      - out/superstore.duckdb
+      - out/kpis.csv

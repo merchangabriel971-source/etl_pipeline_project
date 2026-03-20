@@ -1,0 +1,14 @@
+2026-03-16 02:51:56,428 - INFO - Inicio del pipeline
+2026-03-16 02:55:01,536 - INFO - Inicio del pipeline
+2026-03-16 02:56:54,031 - INFO - Inicio del pipeline
+2026-03-16 02:56:54,081 - INFO - Datos extraídos
+2026-03-16 02:56:54,112 - INFO - Datos transformados
+2026-03-16 02:56:54,118 - INFO - Validación completada
+2026-03-16 02:56:54,274 - INFO - Datos cargados en DuckDB
+2026-03-16 02:56:54,274 - INFO - Pipeline finalizado
+2026-03-20 16:36:51,245 - INFO - Inicio del pipeline
+2026-03-20 16:36:51,318 - INFO - Datos extraídos
+2026-03-20 16:36:51,340 - INFO - Datos transformados
+2026-03-20 16:36:51,345 - INFO - Validación completada
+2026-03-20 16:36:51,484 - INFO - Datos cargados en DuckDB
+2026-03-20 16:36:51,485 - INFO - Pipeline finalizado
